@@ -3,10 +3,22 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VirtualDoll</title>
+    <title>Virtual Doll</title>
     <link rel="stylesheet" href="style.css">
   </head>
   <body>
-    <script src="doll.js"></script>
+    <div class="container">
+    <img id="doll" src="img/deuce idle1.png">
+    <div class="info">
+        Mood: <span id="moodCounter">0</span>
+    </div>
+    <div class="buttons">
+      <button id="surpriseBtn">Greet</button>
+    </div>
+  </div>
+
+    <script src="dollsprite.js"></script>
+    <script src="controller.js"></script>
+    <script src="dollinfo.js"></script>
   </body>
 </html>
